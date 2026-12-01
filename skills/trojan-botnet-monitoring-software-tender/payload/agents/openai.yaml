@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "木马与僵尸网络监测软件开发招投标商机"
+display_name_en: "Trojan and Botnet Monitoring Software Tender Opportunities"
+short_description: "搜索木马与僵尸网络监测软件开发招标与中标公告，区分软件任务边界、公告阶段和核验状态"
+description: "按用户主题搜索招标和中标公告，区分软件许可、开发、集成与硬件边界，不将普通网络安全采购或硬件采购直接当目标商机，不推定兼容性、资格或正在报名。"
+default_prompt: "使用 $trojan-botnet-monitoring-software-tender 搜索木马与僵尸网络监测软件开发招投标商机，默认合并招标和中标首页并保留原文依据。"
+examples_zh:
+  - "查近30天全国“木马与僵尸网络监测软件开发”的招标和中标公告，先给我第一页。"
+  - "查广东近30天同时涉及木马、僵尸网络和监测软件开发的公告，标明实际命中依据。"
+  - "核验我提供的木马与僵尸网络监测软件开发公告，区分软件开发、许可、集成和硬件范围。"
+examples_en:
+  - "Find nationwide tender and award notices for trojan and botnet monitoring software development from the last 30 days; show only the first page."
+  - "Find Guangdong notices from the last 30 days that mention trojans, botnets, and monitoring software development together; state the actual evidence."
+  - "Review my trojan and botnet monitoring software development notice and distinguish software licensing, development, integration, and hardware scope."
+interface:
+  display_name: "木马与僵尸网络监测软件开发招投标商机"
+  short_description: "搜索木马与僵尸网络监测软件开发招标与中标公告，区分软件任务边界、公告阶段和核验状态"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $trojan-botnet-monitoring-software-tender 搜索木马与僵尸网络监测软件开发招投标商机，默认合并招标和中标首页并保留原文依据。"
